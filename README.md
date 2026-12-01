@@ -5,7 +5,7 @@ A responsive weather dashboard that displays current weather and a 5-day forecas
 
 [View Project](https://github.com/HariniVijay-git/tamilnadu-weather-dashboard)
 
-[Live Demo](YOUR_LIVE_WEBSITE_URL) | [GitHub Repository](https://github.com/HariniVijay-git/tamilnadu-weather-dashboard)
+[Live Demo](file:///D:/GitHub-Projects/tamilnadu-weather-dashboard/index.html) | [GitHub Repository](https://github.com/HariniVijay-git/tamilnadu-weather-dashboard)
 ## Dashboard Preview
 
 ![Tamil Nadu Weather Dashboard](weather-dashboard.png)
