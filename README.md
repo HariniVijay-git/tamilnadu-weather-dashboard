@@ -4,6 +4,8 @@ A responsive weather dashboard that displays current weather and a 5-day forecas
 **Technologies:** HTML, CSS, JavaScript, Open-Meteo API
 
 [View Project](https://github.com/HariniVijay-git/tamilnadu-weather-dashboard)
+
+[🌐 Live Demo](file:///D:/GitHub-Projects/tamilnadu-weather-dashboard/index.html)
 ## Dashboard Preview
 
 ![Tamil Nadu Weather Dashboard](weather-dashboard.png)
