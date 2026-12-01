@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tamil Nadu Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">☀</span>
+            <div>
+                <h1>Tamil Nadu Weather</h1>
+                <p>Weather Dashboard</p>
+            </div>
+        </div>
+
+        <div class="header-label">
+            WEATHER FORECAST
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-section">
+            <div>
+                <p class="small-heading">WEATHER OVERVIEW</p>
+                <h2>Explore the weather across Tamil Nadu</h2>
+                <p class="welcome-text">
+                    Check current weather conditions and upcoming forecasts
+                    for cities across Tamil Nadu.
+                </p>
+            </div>
+        </section>
+
+        <section class="search-section">
+
+            <label for="citySelect">Select a city</label>
+
+            <div class="search-controls">
+                <select id="citySelect">
+                    <option value="trichy">Tiruchirappalli</option>
+                    <option value="chennai">Chennai</option>
+                    <option value="madurai">Madurai</option>
+                    <option value="coimbatore">Coimbatore</option>
+                    <option value="salem">Salem</option>
+                    <option value="tirunelveli">Tirunelveli</option>
+                    <option value="thanjavur">Thanjavur</option>
+                    <option value="vellore">Vellore</option>
+                    <option value="erode">Erode</option>
+                    <option value="thoothukudi">Thoothukudi</option>
+                </select>
+
+                <button id="searchButton">
+                    Get Weather
+                </button>
+            </div>
+
+        </section>
+
+        <section class="current-weather">
+
+            <div class="weather-top">
+                <div>
+                    <p class="small-heading">CURRENT WEATHER</p>
+                    <h2 id="cityName">Tiruchirappalli</h2>
+                    <p id="currentDate">Loading date...</p>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    🌤️
+                </div>
+            </div>
+
+            <div class="temperature-area">
+                <h1 id="temperature">--°C</h1>
+                <p id="weatherDescription">Loading weather...</p>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">--°C</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="windSpeed">-- km/h</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-heading">UPCOMING WEATHER</p>
+                    <h2>5-Day Forecast</h2>
+                </div>
+            </div>
+
+            <div class="forecast-grid" id="forecastGrid">
+
+                <div class="forecast-card">
+                    <p>Loading forecast...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <p class="status-message" id="statusMessage">
+            Weather data will appear here.
+        </p>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            Tamil Nadu Weather Dashboard |
+            Built with HTML, CSS & JavaScript
+        </p>
+        <p>Weather data provided by Open-Meteo</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
